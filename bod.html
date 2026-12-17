@@ -1,0 +1,25 @@
+<html>
+    <head>
+        
+    </head>
+    <body>
+        
+        <input type="m" id="to">
+        <button onclick="bodlog()"></button>
+        <p id="h"></p> 
+        <script>
+            function  bodlog(){
+let m=Number(document.getElementById("to").value);
+let i=1 , s=0;
+while(i<=m){
+    if(i%3===0){
+        s++;
+    }
+    i++;
+}
+document.getElementById("h").innerHTML=s;
+            }
+        </script>
+        <a href="index.html">bey</a>
+    </body>
+</html>

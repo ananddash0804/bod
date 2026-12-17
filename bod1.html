@@ -1,0 +1,25 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <input type="number" id="too1"/><br>
+        <button onclick="l()">bod</button>
+        <p id="k"></p>
+        <script>
+            function l(){
+                let n = Number(document.getElementById("too1").value);
+                let i = 1, s = "";
+
+                while(i <= n){
+                    if(i > 10){
+                        s += i ;
+                    }
+                    i++
+                }
+
+
+                document.getElementById("k").innerHTML = s;
+            }
+        </script>
+    </body>
+</html>
